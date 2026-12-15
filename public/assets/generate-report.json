@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-15T15:22:13.221Z",
+  "model": "doubao-seedream-5-5-261028",
+  "endpoint": "https://ark.cn-beijing.volces.com/api/v3/images/generations",
+  "requestSize": "1440x2560",
+  "dryRun": false,
+  "results": [
+    {
+      "id": "home_dusk",
+      "group": "scene",
+      "kind": "background",
+      "status": "generated",
+      "file": "public/assets/images/bg/bg_home_dusk.webp",
+      "seed": 262002,
+      "references": [
+        "title"
+      ],
+      "requestSize": "1440x2560",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "home_night",
+      "group": "scene",
+      "kind": "background",
+      "status": "generated",
+      "file": "public/assets/images/bg/bg_home_night.webp",
+      "seed": 262003,
+      "references": [
+        "title"
+      ],
+      "requestSize": "1440x2560",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "school_gate",
+      "group": "scene",
+      "kind": "background",
+      "status": "generated",
+      "file": "public/assets/images/bg/bg_school_gate.webp",
+      "seed": 262004,
+      "references": [
+        "title"
+      ],
+      "requestSize": "1440x2560",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "workshop",
+      "group": "scene",
+      "kind": "background",
+      "status": "generated",
+      "file": "public/assets/images/bg/bg_workshop.webp",
+      "seed": 262005,
+      "references": [
+        "title"
+      ],
+      "requestSize": "1440x2560",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "rain_room",
+      "group": "scene",
+      "kind": "background",
+      "status": "generated",
+      "file": "public/assets/images/bg/bg_rain_room.webp",
+      "seed": 262006,
+      "references": [
+        "title"
+      ],
+      "requestSize": "1440x2560",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "riverside",
+      "group": "scene",
+      "kind": "background",
+      "status": "generated",
+      "file": "public/assets/images/bg/bg_riverside.webp",
+      "seed": 262007,
+      "references": [
+        "title"
+      ],
+      "requestSize": "1440x2560",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "home_confront",
+      "group": "scene",
+      "kind": "background",
+      "status": "generated",
+      "file": "public/assets/images/bg/bg_home_confront.webp",
+      "seed": 262008,
+      "references": [
+        "title"
+      ],
+      "requestSize": "1440x2560",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "alley_night",
+      "group": "scene",
+      "kind": "background",
+      "status": "generated",
+      "file": "public/assets/images/bg/bg_alley_night.webp",
+      "seed": 262009,
+      "references": [
+        "title"
+      ],
+      "requestSize": "1440x2560",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "facility_corridor",
+      "group": "scene",
+      "kind": "background",
+      "status": "generated",
+      "file": "public/assets/images/bg/bg_facility_corridor.webp",
+      "seed": 262010,
+      "references": [
+        "title"
+      ],
+      "requestSize": "1440x2560",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "facility_room",
+      "group": "scene",
+      "kind": "background",
+      "status": "generated",
+      "file": "public/assets/images/bg/bg_facility_room.webp",
+      "seed": 262011,
+      "references": [
+        "title"
+      ],
+      "requestSize": "1440x2560",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "return_home",
+      "group": "scene",
+      "kind": "background",
+      "status": "generated",
+      "file": "public/assets/images/bg/bg_return_home.webp",
+      "seed": 262012,
+      "references": [
+        "title"
+      ],
+      "requestSize": "1440x2560",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "street_rain",
+      "group": "scene",
+      "kind": "background",
+      "status": "generated",
+      "file": "public/assets/images/bg/bg_street_rain.webp",
+      "seed": 262013,
+      "references": [
+        "title"
+      ],
+      "requestSize": "1440x2560",
+      "width": 1080,
+      "height": 1920
+    },
+    {
+      "id": "rooftop",
+      "group": "scene",
+      "kind": "background",
+      "status": "generated",
+      "file": "public/assets/images/bg/bg_rooftop.webp",
+      "seed": 262014,
+      "references": [
+        "title"
+      ],
+      "requestSize": "1440x2560",
+      "width": 1080,
+      "height": 1920
+    }
+  ],
+  "summary": {
+    "total": 13,
+    "generated": 13,
+    "failed_fallback": 0,
+    "skipped": 0
+  }
+}

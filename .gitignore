@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+.vite/
+
+# secrets — 只提交 .env.example
+.env
+.env.*
+!.env.example
+
+# local tooling
+.DS_Store
+Thumbs.db
+*.log
+test-results/
+playwright-report/
+
+# local env
+.idea/
+.vscode/*
+!.vscode/extensions.json

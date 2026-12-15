@@ -1,0 +1,383 @@
+{
+  "generatedAt": "2026-12-15T15:14:34.232Z",
+  "backgrounds": [
+    {
+      "id": "title",
+      "file": "public/assets/images/bg/bg_title.webp",
+      "width": 1080,
+      "height": 1920,
+      "format": "webp",
+      "bytes": 42616,
+      "hasAlpha": false
+    },
+    {
+      "id": "home_dusk",
+      "file": "public/assets/images/bg/bg_home_dusk.webp",
+      "width": 1080,
+      "height": 1920,
+      "format": "webp",
+      "bytes": 35474,
+      "hasAlpha": false
+    },
+    {
+      "id": "home_night",
+      "file": "public/assets/images/bg/bg_home_night.webp",
+      "width": 1080,
+      "height": 1920,
+      "format": "webp",
+      "bytes": 22594,
+      "hasAlpha": false
+    },
+    {
+      "id": "school_gate",
+      "file": "public/assets/images/bg/bg_school_gate.webp",
+      "width": 1080,
+      "height": 1920,
+      "format": "webp",
+      "bytes": 45620,
+      "hasAlpha": false
+    },
+    {
+      "id": "workshop",
+      "file": "public/assets/images/bg/bg_workshop.webp",
+      "width": 1080,
+      "height": 1920,
+      "format": "webp",
+      "bytes": 29342,
+      "hasAlpha": false
+    },
+    {
+      "id": "rain_room",
+      "file": "public/assets/images/bg/bg_rain_room.webp",
+      "width": 1080,
+      "height": 1920,
+      "format": "webp",
+      "bytes": 36164,
+      "hasAlpha": false
+    },
+    {
+      "id": "riverside",
+      "file": "public/assets/images/bg/bg_riverside.webp",
+      "width": 1080,
+      "height": 1920,
+      "format": "webp",
+      "bytes": 45176,
+      "hasAlpha": false
+    },
+    {
+      "id": "home_confront",
+      "file": "public/assets/images/bg/bg_home_confront.webp",
+      "width": 1080,
+      "height": 1920,
+      "format": "webp",
+      "bytes": 41674,
+      "hasAlpha": false
+    },
+    {
+      "id": "alley_night",
+      "file": "public/assets/images/bg/bg_alley_night.webp",
+      "width": 1080,
+      "height": 1920,
+      "format": "webp",
+      "bytes": 48858,
+      "hasAlpha": false
+    },
+    {
+      "id": "facility_corridor",
+      "file": "public/assets/images/bg/bg_facility_corridor.webp",
+      "width": 1080,
+      "height": 1920,
+      "format": "webp",
+      "bytes": 25876,
+      "hasAlpha": false
+    },
+    {
+      "id": "facility_room",
+      "file": "public/assets/images/bg/bg_facility_room.webp",
+      "width": 1080,
+      "height": 1920,
+      "format": "webp",
+      "bytes": 23598,
+      "hasAlpha": false
+    },
+    {
+      "id": "return_home",
+      "file": "public/assets/images/bg/bg_return_home.webp",
+      "width": 1080,
+      "height": 1920,
+      "format": "webp",
+      "bytes": 24324,
+      "hasAlpha": false
+    },
+    {
+      "id": "street_rain",
+      "file": "public/assets/images/bg/bg_street_rain.webp",
+      "width": 1080,
+      "height": 1920,
+      "format": "webp",
+      "bytes": 39344,
+      "hasAlpha": false
+    },
+    {
+      "id": "rooftop",
+      "file": "public/assets/images/bg/bg_rooftop.webp",
+      "width": 1080,
+      "height": 1920,
+      "format": "webp",
+      "bytes": 35582,
+      "hasAlpha": false
+    }
+  ],
+  "sprites": [
+    {
+      "name": "fangjin_teen",
+      "actor": "fangjin",
+      "look": "teen",
+      "expression": "default",
+      "file": "public/assets/images/sprites/fangjin_teen.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 32400,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangjin_work",
+      "actor": "fangjin",
+      "look": "work",
+      "expression": "default",
+      "file": "public/assets/images/sprites/fangjin_work.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 24892,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangjin_patient",
+      "actor": "fangjin",
+      "look": "patient",
+      "expression": "default",
+      "file": "public/assets/images/sprites/fangjin_patient.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 24170,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangyan_child",
+      "actor": "fangyan",
+      "look": "child",
+      "expression": "default",
+      "file": "public/assets/images/sprites/fangyan_child.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 23094,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangyan_school",
+      "actor": "fangyan",
+      "look": "school",
+      "expression": "default",
+      "file": "public/assets/images/sprites/fangyan_school.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 25566,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangyan_injured",
+      "actor": "fangyan",
+      "look": "injured",
+      "expression": "default",
+      "file": "public/assets/images/sprites/fangyan_injured.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 24714,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangjin_teen_protective",
+      "actor": "fangjin",
+      "look": "teen",
+      "expression": "protective",
+      "file": "public/assets/images/sprites/fangjin_teen_protective.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 31402,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangjin_work_surprised",
+      "actor": "fangjin",
+      "look": "work",
+      "expression": "surprised",
+      "file": "public/assets/images/sprites/fangjin_work_surprised.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 25358,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangjin_patient_feigned",
+      "actor": "fangjin",
+      "look": "patient",
+      "expression": "feigned",
+      "file": "public/assets/images/sprites/fangjin_patient_feigned.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 24424,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangjin_return",
+      "actor": "fangjin",
+      "look": "return",
+      "expression": "default",
+      "file": "public/assets/images/sprites/fangjin_return.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 26050,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangjin_return_broken",
+      "actor": "fangjin",
+      "look": "return",
+      "expression": "broken",
+      "file": "public/assets/images/sprites/fangjin_return_broken.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 26260,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangjin_return_empty",
+      "actor": "fangjin",
+      "look": "return",
+      "expression": "empty",
+      "file": "public/assets/images/sprites/fangjin_return_empty.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 24948,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangyan_child_cry",
+      "actor": "fangyan",
+      "look": "child",
+      "expression": "cry",
+      "file": "public/assets/images/sprites/fangyan_child_cry.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 23478,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangyan_school_confession",
+      "actor": "fangyan",
+      "look": "school",
+      "expression": "confession",
+      "file": "public/assets/images/sprites/fangyan_school_confession.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 26036,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangyan_school_frightened",
+      "actor": "fangyan",
+      "look": "school",
+      "expression": "frightened",
+      "file": "public/assets/images/sprites/fangyan_school_frightened.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 25712,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangyan_injured_angry",
+      "actor": "fangyan",
+      "look": "injured",
+      "expression": "angry",
+      "file": "public/assets/images/sprites/fangyan_injured_angry.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 24342,
+      "hasAlpha": true
+    },
+    {
+      "name": "fangyan_leaving",
+      "actor": "fangyan",
+      "look": "leaving",
+      "expression": "default",
+      "file": "public/assets/images/sprites/fangyan_leaving.webp",
+      "width": 720,
+      "height": 1080,
+      "format": "webp",
+      "bytes": 25932,
+      "hasAlpha": true
+    }
+  ],
+  "icons": [
+    {
+      "name": "icon-192.png",
+      "purpose": "any",
+      "maskable": false,
+      "file": "public/assets/icons/icon-192.png",
+      "width": 192,
+      "height": 192,
+      "format": "png",
+      "bytes": 51246,
+      "hasAlpha": true
+    },
+    {
+      "name": "icon-512.png",
+      "purpose": "any",
+      "maskable": false,
+      "file": "public/assets/icons/icon-512.png",
+      "width": 512,
+      "height": 512,
+      "format": "png",
+      "bytes": 184836,
+      "hasAlpha": true
+    },
+    {
+      "name": "icon-maskable-512.png",
+      "purpose": "maskable",
+      "maskable": true,
+      "file": "public/assets/icons/icon-maskable-512.png",
+      "width": 512,
+      "height": 512,
+      "format": "png",
+      "bytes": 172749,
+      "hasAlpha": true
+    },
+    {
+      "name": "apple-touch-icon.png",
+      "purpose": "apple-touch-icon",
+      "maskable": false,
+      "file": "public/assets/icons/apple-touch-icon.png",
+      "width": 180,
+      "height": 180,
+      "format": "png",
+      "bytes": 46378,
+      "hasAlpha": true
+    }
+  ]
+}

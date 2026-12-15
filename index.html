@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#111a1c" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="木槿与砚" />
+    <meta
+      name="description"
+      content="《木槿与砚》— 一部关于木槿、旧砚与两个少年的短篇竖屏视觉小说。槿花朝开暮落，砚中旧墨未干。"
+    />
+    <title>木槿与砚 · 短篇视觉小说</title>
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./assets/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./assets/icons/icon-192.png" />
+  </head>
+  <body>
+    <div id="app">
+      <main id="stage" class="stage" data-screen="title" aria-label="木槿与砚 · 视觉小说" tabindex="-1">
+        <div id="scene" class="scene">
+          <!-- 背景：双层交叉淡入 -->
+          <div class="bg-stack" aria-hidden="true">
+            <div class="bg-layer bg-layer-a is-active"></div>
+            <div class="bg-layer bg-layer-b"></div>
+            <div class="bg-grade"></div>
+            <div class="weather" id="weather"></div>
+            <div class="vignette"></div>
+          </div>
+
+          <!-- 人物立绘层 -->
+          <div class="sprites" id="sprites" aria-hidden="true">
+            <div class="sprite-slot sprite-slot-left" data-slot="left">
+              <img alt="" draggable="false" />
+            </div>
+            <div class="sprite-slot sprite-slot-right" data-slot="right">
+              <img alt="" draggable="false" />
+            </div>
+          </div>
+
+          <!-- 特殊视觉滤镜 -->
+          <div class="grain" aria-hidden="true"></div>
+          <div class="institution-mask" aria-hidden="true"></div>
+          <div class="institution-warp" aria-hidden="true"></div>
+          <div class="rooftop-shade" aria-hidden="true"></div>
+
+          <!-- 游戏 HUD -->
+          <div id="hud" class="hud is-hidden" aria-hidden="true">
+            <header class="topbar">
+              <div class="chapter-chip" id="chapter-chip">
+                <span class="chapter-chip-seal" id="chapter-seal">序</span>
+                <span class="chapter-chip-text">
+                  <span class="chapter-chip-index" id="chapter-index">序章</span>
+                  <span class="chapter-chip-title" id="chapter-title">槿花未开</span>
+                </span>
+              </div>
+              <nav class="quick-menu" id="quick-menu" aria-label="游戏菜单"></nav>
+            </header>
+
+            <!-- 伪装的手机消息卡片（剧情演出） -->
+            <div id="phone-card" class="phone-card" hidden aria-live="polite">
+              <div class="phone-card-top">
+                <span class="phone-avatar">妈</span>
+                <div>
+                  <strong>妈妈</strong>
+                  <small>短信 · 现在</small>
+                </div>
+                <span class="phone-signal"><i></i><i></i><i></i><i></i></span>
+              </div>
+              <p class="phone-card-msg" id="phone-card-msg"></p>
+            </div>
+
+            <!-- 伪选项 -->
+            <div id="choice-layer" class="choice-layer" hidden></div>
+
+            <!-- 对话框 -->
+            <section class="dialogue" id="dialogue" aria-label="对话">
+              <div class="dialogue-ornament" aria-hidden="true"></div>
+              <div class="nameplate" id="nameplate">
+                <span class="nameplate-flower" aria-hidden="true"></span>
+                <span id="speaker">旁白</span>
+              </div>
+              <div class="dialogue-body">
+                <p id="dialogue-text" class="dialogue-text" aria-live="polite" aria-atomic="true" aria-busy="false"></p>
+              </div>
+              <div class="dialogue-footer">
+                <span class="dialogue-progress" id="dialogue-progress"></span>
+                <span class="dialogue-hint" id="dialogue-hint">轻触继续</span>
+                <span class="continue-glyph" id="continue-glyph" aria-hidden="true">
+                  <svg viewBox="0 0 24 12" width="24" height="12"><path d="M2 2.5c4.5 0 7.5 7 10 7s5.5-7 10-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+                </span>
+              </div>
+            </section>
+          </div>
+
+          <!-- 标题页 -->
+          <section id="title-screen" class="screen title-screen" aria-label="标题页">
+            <div class="title-veil"></div>
+            <div class="title-petals" aria-hidden="true"></div>
+            <div class="title-content">
+              <div class="title-eyebrow">
+                <span class="title-eyebrow-line"></span>
+                <span>短篇剧情视觉小说</span>
+                <span class="title-eyebrow-line"></span>
+              </div>
+              <div class="title-lockup">
+                <span class="title-side-note">槿花朝开暮落<br />砚中旧墨未干</span>
+                <h1 class="game-title" aria-label="木槿与砚">
+                  <span class="title-char">木</span><span class="title-char">槿</span>
+                  <span class="title-and">与</span>
+                  <span class="title-char">砚</span>
+                </h1>
+                <span class="title-seal" aria-hidden="true">槿<br />砚</span>
+              </div>
+              <p class="title-sub">有些花只开一个傍晚，<br />有些墨一辈子也洗不掉。</p>
+              <p class="title-rating">BE · 单主线 · 约 10 分钟</p>
+              <div class="title-actions">
+                <button class="btn-title-primary" id="btn-start" type="button">
+                  <span class="btn-title-small">翻开旧事</span>
+                  <span class="btn-title-big">开始阅读</span>
+                </button>
+                <div class="title-secondary-row">
+                  <button class="btn-title-ghost" id="btn-continue" type="button" hidden>继续上次</button>
+                  <button class="btn-title-ghost" id="btn-title-load" type="button">读取存档</button>
+                  <button class="btn-title-ghost" id="btn-title-settings" type="button">设置</button>
+                </div>
+              </div>
+              <p class="title-foot">建议佩戴耳机 · 竖屏游玩 · 本地离线可运行</p>
+            </div>
+          </section>
+
+          <!-- 内容预警页 -->
+          <section id="warning-screen" class="screen warning-screen is-hidden" aria-label="内容预警">
+            <div class="warning-inner">
+              <div class="warning-eyebrow"><span></span>阅读之前<span></span></div>
+              <h2 class="warning-title">内容预警</h2>
+              <div class="warning-card">
+                <p>本作是一部<strong>虚构的悲剧向视觉小说</strong>，包含以下可能引起不适的情节描写：</p>
+                <ul class="warning-list">
+                  <li><span>家庭暴力</span><small>辱骂、体罚与原生家庭创伤</small></li>
+                  <li><span>创伤与歧视</span><small>针对同性情感的歧视、强制“矫治”与精神压迫</small></li>
+                  <li><span>轻生与死亡</span><small>结局涉及自我终结的暗示与死亡</small></li>
+                </ul>
+                <p class="warning-sensitive">相关画面均以<strong>阴影、空房间、冷光、雨与剪影</strong>等意象表现。剧情为虚构创作，不代表对任何暴力或“矫治”的认同。</p>
+              </div>
+              <p class="warning-note">如果你正在经历相似困境，请向身边可信任的人或当地专业机构求助。<br />你不必独自承受。</p>
+              <button class="btn-ink" id="btn-begin" type="button">
+                <span>点击开始</span>
+                <small>开启声音，进入序章</small>
+              </button>
+              <button class="btn-text" id="btn-warning-back" type="button">返回标题</button>
+            </div>
+          </section>
+
+          <!-- 黑屏终幕标题 -->
+          <div id="finale-card" class="finale-card" aria-hidden="true">
+            <div class="finale-rule"></div>
+            <div class="finale-seal">终</div>
+            <h2 class="finale-title">木槿与砚</h2>
+            <p class="finale-sub">槿花朝开暮落 · 砚中旧墨未干</p>
+            <div class="finale-rule"></div>
+          </div>
+
+          <!-- 结局页 -->
+          <section id="ending-screen" class="screen ending-screen is-hidden" aria-label="结局">
+            <div class="ending-inner">
+              <div class="ending-kicker">BAD ENDING</div>
+              <div class="ending-seal">终</div>
+              <h2 class="ending-title">槿花朝落</h2>
+              <p class="ending-poem">
+                木槿朝开暮落，<br />
+                砚中旧墨，再无人研。
+              </p>
+              <div class="ending-meta">
+                <span>序章 → 终章</span>
+                <span id="ending-stats">已读 0 句</span>
+              </div>
+              <p class="ending-thanks">谢谢你把这段旧事读到最后一页。</p>
+              <div class="ending-actions">
+                <button class="btn-ink" id="btn-ending-restart" type="button"><span>重新阅读</span><small>从序章开始</small></button>
+                <button class="btn-text" id="btn-ending-title" type="button">返回标题</button>
+              </div>
+            </div>
+          </section>
+
+          <!-- 过场 / 闪白 -->
+          <div id="fade-layer" class="fade-layer" aria-hidden="true"></div>
+          <div id="flash-layer" class="flash-layer" aria-hidden="true"></div>
+
+          <!-- 面板弹层 -->
+          <div id="modal-root" class="modal-root" hidden>
+            <div class="modal-backdrop" data-close-modal></div>
+            <section class="modal-panel" id="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+              <header class="modal-head">
+                <div>
+                  <span class="modal-kicker" id="modal-kicker">ARCHIVE</span>
+                  <h2 id="modal-title">面板</h2>
+                </div>
+                <button class="modal-close" type="button" data-close-modal aria-label="关闭">
+                  <svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 5l14 14M19 5L5 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                </button>
+              </header>
+              <div class="modal-body" id="modal-body"></div>
+            </section>
+          </div>
+
+          <!-- 提示吐司 -->
+          <div id="toast" class="toast" role="status" aria-live="polite"></div>
+        </div>
+
+        <!-- 横屏提示：仅在触屏且横屏时显示 -->
+        <div id="rotate-hint" class="rotate-hint" role="dialog" aria-modal="true" aria-labelledby="rotate-hint-title">
+          <div class="rotate-phone" aria-hidden="true">
+            <svg viewBox="0 0 64 110" width="46" height="78"><rect x="8" y="4" width="48" height="102" rx="9" fill="none" stroke="currentColor" stroke-width="3"/><line x1="26" y1="96" x2="38" y2="96" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+          </div>
+          <h2 id="rotate-hint-title">建议竖屏游玩</h2>
+          <p>《木槿与砚》为 9:16 竖屏体验。</p>
+          <button type="button" id="btn-rotate-dismiss">继续横屏浏览</button>
+        </div>
+      </main>
+
+      <div class="desktop-caption" aria-hidden="true">
+        <span>木槿与砚</span>
+        <i></i>
+        <span>KINETIC NOVEL</span>
+      </div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

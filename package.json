@@ -1,0 +1,25 @@
+{
+  "name": "mujin-yu-yan",
+  "private": true,
+  "version": "1.0.0",
+  "description": "《木槿与砚》— 移动端竖屏短篇剧情向视觉小说",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "generate:assets": "node scripts/generate-assets.mjs",
+    "generate:local": "node scripts/generate-local-assets.mjs",
+    "generate:audio": "node scripts/generate-audio.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:e2e": "node tests/e2e.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/noto-serif-sc": "^5.3.2"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0",
+    "sharp": "^0.35.6",
+    "vite": "^8.4.3"
+  }
+}
